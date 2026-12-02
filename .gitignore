@@ -1,0 +1,14 @@
+# Puzzle inputs are personal; AoC asks that they not be published.
+inputs/*
+!inputs/.gitkeep
+
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Rust
+target/
+
+# Go
+/go/bin/
