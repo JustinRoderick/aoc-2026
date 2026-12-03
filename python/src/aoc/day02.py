@@ -1,3 +1,5 @@
+from collections import Counter
+
 def part1(data:str) -> int:
     programs = data.strip()
     distance = 0
@@ -16,5 +18,6 @@ def part1(data:str) -> int:
     
     return distance
 
-def part2(data:str) -> int:
-    return 0
+def part2(data: str) -> int:
+    c = Counter(data.strip())
+    return part1(''.join(ch * c[ch] for ch in 'rvbgyo'))
